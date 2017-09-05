@@ -1,6 +1,3 @@
-Welcome to the data-mining wiki!
-
-
 模型基本靠试，所以如果有个 pipeline 的框架会方便很多。pipline 中最最重要的是测试。如果能像 junit 那样能方便的做测试，就非常好。有鉴于模型训练非常耗时，如果测试可以快速部署到机器，测试完可以及时通知做测试的人就非常好。
 调研一下 spark mllib, tensorflow, sklearn, gensim 中有没有相似的功能，做到了那种程度。
 
